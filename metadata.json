@@ -1,0 +1,6 @@
+{
+  "name": "آزمون انگلیسی",
+  "description": "آموزش الفبا و گرامر انگلیسی از صفر به زبان ساده با آزمون جامع ۳۰ سوالی (چهارگزینه‌ای، جای خالی، صحیح و غلط و تشریحی) و پاسخنامه کامل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
